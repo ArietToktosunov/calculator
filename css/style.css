@@ -1,0 +1,47 @@
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    background: #E3D398;
+}
+button{
+    margin: 0 3px 6px 0;
+}
+#buttons{
+    width: 90%;
+    height: 65%;
+    background: #444444;
+    border-radius: 10px;
+    box-shadow: #000000 1px 1px 0px 1px inset;
+    padding: 2px 0 0 3px;
+}
+button{
+    width: 22.7%;
+    height: 18%;
+    background-color: #D9D9D9;
+    border-radius: 10px;
+    font-size: 25px;
+    color: #474747;
+    box-shadow: #000000 1px 1px 0px 1px
+}
+#main-calc{
+    width: 20%;
+    height: 63%;
+    background: gray;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: #000000 4px 4px 0px 4px
+}
+#display{
+    background: #E3E3E3;
+    height: 17%;
+    width: 90%;
+    text-align: end;
+    font-size: 26px;
+    box-shadow: #000000 2px 1px 0px 1px inset;
+}
